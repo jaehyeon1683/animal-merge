@@ -1,0 +1,35 @@
+{
+  "world": {
+    "gravity": { "x": 0, "y": 0.9 }
+  },
+  "merge": {
+    "mergeForce": 0.025,
+    "mergeDelay": 50
+  },
+  "drop": {
+    "cooldownMs": 420,
+    "spawnY": 100
+  },
+  "gameOver": {
+    "graceMs": 2000
+  },
+  "engine": {
+    "positionIterations": 8,
+    "velocityIterations": 6,
+    "enableSleeping": false,
+    "maxBodies": 35
+  },
+  "animals": {
+    "tier1":  { "restitution": 0.32, "friction": 0.48, "frictionAir": 0.028, "density": 0.0010 },
+    "tier2":  { "restitution": 0.30, "friction": 0.50, "frictionAir": 0.027, "density": 0.0012 },
+    "tier3":  { "restitution": 0.28, "friction": 0.52, "frictionAir": 0.026, "density": 0.0014 },
+    "tier4":  { "restitution": 0.27, "friction": 0.55, "frictionAir": 0.025, "density": 0.0016 },
+    "tier5":  { "restitution": 0.26, "friction": 0.58, "frictionAir": 0.025, "density": 0.0018 },
+    "tier6":  { "restitution": 0.25, "friction": 0.60, "frictionAir": 0.025, "density": 0.0020 },
+    "tier7":  { "restitution": 0.24, "friction": 0.62, "frictionAir": 0.025, "density": 0.0022 },
+    "tier8":  { "restitution": 0.22, "friction": 0.65, "frictionAir": 0.025, "density": 0.0024 },
+    "tier9":  { "restitution": 0.20, "friction": 0.68, "frictionAir": 0.025, "density": 0.0026 },
+    "tier10": { "restitution": 0.18, "friction": 0.72, "frictionAir": 0.025, "density": 0.0032 },
+    "tier11": { "restitution": 0.15, "friction": 0.78, "frictionAir": 0.025, "density": 0.0036 }
+  }
+}

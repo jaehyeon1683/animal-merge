@@ -1,0 +1,101 @@
+{
+  "tier1": {
+    "id": "tier1",
+    "tier": 1,
+    "name": "햄스터",
+    "radius": 16,
+    "score": 10,
+    "description": "볼에 해바라기씨를 가득 담고 있어요. 먹보!",
+    "spriteKey": "animal_hamster"
+  },
+  "tier2": {
+    "id": "tier2",
+    "tier": 2,
+    "name": "아기토끼",
+    "radius": 20,
+    "score": 30,
+    "description": "아직 귀가 작아요. 크면 더 귀여워질 거예요.",
+    "spriteKey": "animal_baby_rabbit"
+  },
+  "tier3": {
+    "id": "tier3",
+    "tier": 3,
+    "name": "아기고양이",
+    "radius": 28,
+    "score": 60,
+    "description": "고집이 세지만 합체할 때만큼은 순순히.",
+    "spriteKey": "animal_baby_cat"
+  },
+  "tier4": {
+    "id": "tier4",
+    "tier": 4,
+    "name": "아기강아지",
+    "radius": 36,
+    "score": 100,
+    "description": "꼬리만 흔들어도 행복해요.",
+    "spriteKey": "animal_baby_dog"
+  },
+  "tier5": {
+    "id": "tier5",
+    "tier": 5,
+    "name": "토끼",
+    "radius": 44,
+    "score": 150,
+    "description": "이제 귀가 길어졌어요. 폴짝폴짝!",
+    "spriteKey": "animal_rabbit"
+  },
+  "tier6": {
+    "id": "tier6",
+    "tier": 6,
+    "name": "고양이",
+    "radius": 52,
+    "score": 210,
+    "description": "도도하지만 합체엔 진심.",
+    "spriteKey": "animal_cat"
+  },
+  "tier7": {
+    "id": "tier7",
+    "tier": 7,
+    "name": "강아지",
+    "radius": 60,
+    "score": 280,
+    "description": "모두의 친구. 짖는 법은 잊었어요.",
+    "spriteKey": "animal_dog"
+  },
+  "tier8": {
+    "id": "tier8",
+    "tier": 8,
+    "name": "여우",
+    "radius": 72,
+    "score": 360,
+    "description": "꼬리 9개의 비밀…은 사실 1개. 비밀이에요.",
+    "spriteKey": "animal_fox"
+  },
+  "tier9": {
+    "id": "tier9",
+    "tier": 9,
+    "name": "곰",
+    "radius": 84,
+    "score": 450,
+    "description": "꿀 좀 가져오라고 합체했어요. 화 안 났어요.",
+    "spriteKey": "animal_bear"
+  },
+  "tier10": {
+    "id": "tier10",
+    "tier": 10,
+    "name": "사자",
+    "radius": 96,
+    "score": 550,
+    "description": "정글의 왕? 여기선 합체의 왕! 갈기 부럽죠.",
+    "spriteKey": "animal_lion"
+  },
+  "tier11": {
+    "id": "tier11",
+    "tier": 11,
+    "name": "전설의 동물",
+    "radius": 112,
+    "score": 1000,
+    "description": "당신이 본 가장 큰 친구. 무엇일까요?",
+    "spriteKey": "animal_legend"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "byChain": [
+    { "chain": 1, "multiplier": 1.0,  "label": "" },
+    { "chain": 2, "multiplier": 1.5,  "label": "x2!" },
+    { "chain": 3, "multiplier": 2.0,  "label": "x3!" },
+    { "chain": 4, "multiplier": 3.0,  "label": "x4!!" },
+    { "chain": 5, "multiplier": 4.0,  "label": "x5!!!" },
+    { "chain": 6, "multiplier": 5.5,  "label": "x6 GREAT!" },
+    { "chain": 7, "multiplier": 7.0,  "label": "x7 INSANE!" }
+  ],
+  "chainResetMs": 1500
+}

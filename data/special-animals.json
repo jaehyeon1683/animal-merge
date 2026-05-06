@@ -1,0 +1,165 @@
+{
+  "golden_hamster": {
+    "id": "golden_hamster",
+    "name": "황금 햄스터",
+    "baseTier": 1,
+    "description": "금빛으로 빛나는 특별한 햄스터. 5연쇄의 증표.",
+    "unlockCondition": {
+      "type": "chain_combo",
+      "value": 5,
+      "description": "1판에서 5연쇄 합체 달성"
+    },
+    "rarity": "rare",
+    "spriteKey": "placeholder_golden_hamster"
+  },
+  "rainbow_rabbit": {
+    "id": "rainbow_rabbit",
+    "name": "무지개 토끼",
+    "baseTier": 5,
+    "description": "토끼를 100번 합쳐 본 자에게만 보이는 무지개.",
+    "unlockCondition": {
+      "type": "total_merge",
+      "value": 100,
+      "tier": 5,
+      "description": "토끼 누적 100회 합체"
+    },
+    "rarity": "rare",
+    "spriteKey": "placeholder_rainbow_rabbit"
+  },
+  "starlit_cat": {
+    "id": "starlit_cat",
+    "name": "별빛 고양이",
+    "baseTier": 6,
+    "description": "별이 박힌 망토를 두른 신비로운 고양이.",
+    "unlockCondition": {
+      "type": "high_score",
+      "value": 10000,
+      "description": "최고 점수 10,000 돌파"
+    },
+    "rarity": "epic",
+    "spriteKey": "placeholder_starlit_cat"
+  },
+  "legendary_dragon": {
+    "id": "legendary_dragon",
+    "name": "전설의 드래곤",
+    "baseTier": 11,
+    "description": "최후의 합체. 모든 동물의 정점.",
+    "unlockCondition": {
+      "type": "tier_reach",
+      "value": 11,
+      "description": "Tier 11 최초 도달"
+    },
+    "rarity": "legendary",
+    "spriteKey": "placeholder_legendary_dragon"
+  },
+  "fire_bear": {
+    "id": "fire_bear",
+    "name": "불꽃 곰",
+    "baseTier": 9,
+    "description": "용암을 마신 곰. 30초 안에 10번 합쳤을 때 등장.",
+    "unlockCondition": {
+      "type": "speed_merge",
+      "value": 10,
+      "withinMs": 30000,
+      "description": "30초 내에 10회 합체"
+    },
+    "rarity": "legendary",
+    "spriteKey": "placeholder_fire_bear"
+  },
+  "angel_rabbit": {
+    "id": "angel_rabbit",
+    "name": "천사 토끼",
+    "baseTier": 2,
+    "description": "5분 동안 게임오버 라인을 한 번도 넘지 않은 자에게.",
+    "unlockCondition": {
+      "type": "no_gameover",
+      "value": 300000,
+      "description": "5분 동안 게임오버 라인 안 넘기"
+    },
+    "rarity": "epic",
+    "spriteKey": "placeholder_angel_rabbit"
+  },
+  "ghost_hamster": {
+    "id": "ghost_hamster",
+    "name": "유령 햄스터",
+    "baseTier": 1,
+    "description": "한 판에서 햄스터(Tier 1)를 20번 합치면 보이기 시작한다.",
+    "unlockCondition": {
+      "type": "total_merge",
+      "value": 20,
+      "tier": 1,
+      "description": "햄스터 누적 20회 합체 (1판)"
+    },
+    "rarity": "rare",
+    "spriteKey": "placeholder_ghost_hamster"
+  },
+  "demon_cat": {
+    "id": "demon_cat",
+    "name": "악마 고양이",
+    "baseTier": 6,
+    "description": "1판에 고양이(Tier 6)를 10번 합치면 부활합니다.",
+    "unlockCondition": {
+      "type": "total_merge",
+      "value": 10,
+      "tier": 6,
+      "description": "고양이 누적 10회 합체 (1판)"
+    },
+    "rarity": "epic",
+    "spriteKey": "placeholder_demon_cat"
+  },
+  "crowned_lion": {
+    "id": "crowned_lion",
+    "name": "왕관 사자",
+    "baseTier": 10,
+    "description": "최고 점수 30,000점을 돌파하면 왕관이 빛납니다.",
+    "unlockCondition": {
+      "type": "high_score",
+      "value": 30000,
+      "description": "최고 점수 30,000 돌파"
+    },
+    "rarity": "legendary",
+    "spriteKey": "placeholder_crowned_lion"
+  },
+  "snowflake_fox": {
+    "id": "snowflake_fox",
+    "name": "눈꽃 여우",
+    "baseTier": 8,
+    "description": "겨울(12~2월)에만 만날 수 있는 차가운 친구.",
+    "unlockCondition": {
+      "type": "season",
+      "value": "winter",
+      "months": [12, 1, 2],
+      "description": "겨울 시즌 한정 (12~2월)"
+    },
+    "rarity": "epic",
+    "spriteKey": "placeholder_snowflake_fox"
+  },
+  "cherry_dog": {
+    "id": "cherry_dog",
+    "name": "벚꽃 강아지",
+    "baseTier": 7,
+    "description": "봄(3~5월)에 피는 벚꽃처럼 잠깐 등장.",
+    "unlockCondition": {
+      "type": "season",
+      "value": "spring",
+      "months": [3, 4, 5],
+      "description": "봄 시즌 한정 (3~5월)"
+    },
+    "rarity": "epic",
+    "spriteKey": "placeholder_cherry_dog"
+  },
+  "triple_lion": {
+    "id": "triple_lion",
+    "name": "사자 3총사",
+    "baseTier": 10,
+    "description": "한 화면에 사자(Tier 10) 3마리 동시 보유 시 등장.",
+    "unlockCondition": {
+      "type": "simultaneous",
+      "value": 3,
+      "tier": 10,
+      "description": "사자 3마리 동시 보유"
+    },
+    "rarity": "legendary",
+    "spriteKey": "placeholder_triple_lion"
+  }
+}
